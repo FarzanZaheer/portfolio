@@ -9,13 +9,13 @@ export const ProjectsSection = () => {
 				<div className="space-y-8 sm:space-y-12">
 					{[
 						{
-							title: 'E-commerce PWA',
-							description: 'High-performance Progressive Web App with offline capabilities',
-							metrics: {
-								performance: 98,
-								accessibility: 100,
-								seo: 100,
-							},
+							title: 'eBrain',
+							description: 'AI powered event management system',
+							// metrics: {
+							// 	performance: 98,
+							// 	accessibility: 100,
+							// 	seo: 100,
+							// },
 							techDetails: ['Service Worker implementation', 'IndexedDB for offline data', 'Streaming SSR', 'Dynamic code splitting'],
 							image: '/code.jpg',
 						},
@@ -38,7 +38,7 @@ export const ProjectsSection = () => {
 									<p className="text-sm sm:text-base text-gray-600 dark:text-gray-400">{project.description}</p>
 
 									{/* Performance Metrics */}
-									<div className="space-y-3">
+									{/* <div className="space-y-3">
 										<h4 className="text-base sm:text-lg font-semibold text-gray-900 dark:text-white">Performance Metrics</h4>
 										<div className="grid grid-cols-3 gap-2 sm:gap-4">
 											{Object.entries(project.metrics).map(([key, value]) => (
@@ -48,7 +48,7 @@ export const ProjectsSection = () => {
 												</div>
 											))}
 										</div>
-									</div>
+									</div> */}
 
 									{/* Technical Implementation */}
 									<div>

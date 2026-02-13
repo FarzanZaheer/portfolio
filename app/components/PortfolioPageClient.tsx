@@ -18,7 +18,7 @@ export function PortfolioPageClient() {
 				<HeroSection />
 				<SkillsSection />
 				<ProjectsSection />
-				<WebCapabilitiesSection />
+				{/* <WebCapabilitiesSection /> */}
 				<ContactSection />
 			</main>
 		</div>

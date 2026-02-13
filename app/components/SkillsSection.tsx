@@ -10,7 +10,7 @@ export const SkillsSection = () => {
 						{
 							category: 'Frontend Development',
 							skills: [
-								{ name: 'React & Next.js', level: 95 },
+								{ name: 'Vue', level: 95 },
 								{ name: 'TypeScript', level: 90 },
 								{ name: 'Modern CSS', level: 95 },
 								{ name: 'Web Animation', level: 85 },

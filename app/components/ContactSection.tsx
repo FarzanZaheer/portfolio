@@ -7,7 +7,7 @@ export const ContactSection = () => {
 			<div className="max-w-4xl mx-auto text-center px-4 sm:px-6">
 				<h2 className="text-2xl sm:text-3xl font-bold mb-4 sm:mb-6 text-gray-900 dark:text-white">Let&apos;s Build Something Amazing</h2>
 				<p className="text-sm sm:text-base text-gray-600 dark:text-gray-400 mb-6">
-					Looking for a developer who can create high-performance, interactive web experiences?
+					Looking for a software developer who can develop scalable software applications?
 				</p>
 
 				{/* Location */}
@@ -21,14 +21,14 @@ export const ContactSection = () => {
 						/>
 						<path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
 					</svg>
-					<span>San Francisco, CA</span>
+					<span>Peshawar, Pakistan</span>
 				</div>
 
 				<div className="max-w-xl mx-auto">
 					<ContactForm />
 				</div>
 
-				<div className="flex flex-col sm:flex-row justify-center gap-4 my-8">
+				{/* <div className="flex flex-col sm:flex-row justify-center gap-4 my-8">
 					<a
 						href="/resume.pdf"
 						target="_blank"
@@ -44,10 +44,10 @@ export const ContactSection = () => {
 						</svg>
 						View Resume
 					</a>
-				</div>
+				</div> */}
 
 				{/* Social Links */}
-				<div className="flex justify-center gap-6">
+				{/* <div className="flex justify-center gap-6">
 					<a
 						href="https://github.com"
 						target="_blank"
@@ -78,7 +78,7 @@ export const ContactSection = () => {
 							<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
 						</svg>
 					</a>
-				</div>
+				</div> */}
 			</div>
 		</section>
 	);
